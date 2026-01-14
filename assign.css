@@ -366,3 +366,56 @@ body{
   align-items: center;
   margin-bottom: 20px;
 }
+.idea .idea2 .id1{
+ font-size: 16px;
+ color: #469064;
+ font-weight: 500;
+}
+.idea .idea2 .id2{
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.idea .idea2 .id3{
+    font-size: 16px;
+    color: #627282;
+    font-weight: 400;
+}
+
+.idea .idea2 .id4 .d1{
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+    font-weight: 500; 
+    margin-bottom: 15px;
+}
+.idea .idea2 .id4 .d2{
+    display: flex;
+    gap: 10px;
+    font-weight: 500; 
+    margin-bottom: 15px;
+}
+.idea .idea2 .id4 .d3{
+    display: flex;
+    gap: 10px;
+    font-weight: 500;
+    margin-bottom: 15px; 
+}
+.idea .idea2 .id4 .d4{
+    display: flex;
+    gap: 10px;
+    font-weight: 500;
+    margin-bottom: 15px; 
+}
+.idea{
+    width: 85%;
+    max-width: 1360px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 50px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
