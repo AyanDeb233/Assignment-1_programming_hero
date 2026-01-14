@@ -419,3 +419,57 @@ body{
     margin-top: 100px;
     margin-bottom: 50px;
 }
+.event .e1{
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.event .e2{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #627282;
+    text-align: center;
+    padding: 4px;
+}
+.event .e3 .ebox{
+    width: 194px;
+    height: 52px;
+    background-color: #469165;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 12px 16px 12px 16px;
+    font-weight: 500;
+}
+.event .e3 svg{
+    width: 20px;
+    height: 20px;
+    stroke-width: 2.2;
+}
+.event .e4{
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #627282;
+    margin-top: 20px;
+}
+.event{
+    width: 85%;
+    max-width: 1360px;
+    height: 384px;
+    margin: 0 auto;
+    background-color: #f6f6f2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 100px;
+}
